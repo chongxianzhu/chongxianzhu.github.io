@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chongxian Zhu</title>
+<meta name="description" content="Chongxian Zhu, econometrician at the University of Birmingham. Panel data econometrics, threshold and kink regression, structural breaks, interactive fixed effects.">
+<style>
+  :root {
+    --text: #1f2328;
+    --muted: #57606a;
+    --accent: #7a1f2b;
+    --rule: #d8dee4;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+  header h1 {
+    margin: 0 0 4px;
+    font-size: 2.1rem;
+    font-weight: normal;
+    letter-spacing: 0.01em;
+  }
+  header .role {
+    margin: 0;
+    color: var(--muted);
+  }
+  nav {
+    margin: 20px 0 8px;
+    padding: 10px 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.92rem;
+  }
+  nav a { margin-right: 18px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h2 {
+    margin: 44px 0 12px;
+    font-size: 1.25rem;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  h3 {
+    margin: 22px 0 4px;
+    font-size: 1.05rem;
+  }
+  .paper { margin-bottom: 22px; }
+  .paper .title { font-weight: bold; }
+  .paper .meta { color: var(--muted); margin: 2px 0; }
+  .paper .links {
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.9rem;
+    margin-top: 4px;
+  }
+  .paper .links a { margin-right: 14px; }
+  details { margin-top: 6px; }
+  summary {
+    cursor: pointer;
+    color: var(--accent);
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.9rem;
+  }
+  .abstract { margin: 8px 0 0; text-align: justify; }
+  .jmp-tag {
+    display: inline-block;
+    margin-bottom: 4px;
+    padding: 1px 8px;
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    color: var(--accent);
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  ul.plain { list-style: none; padding: 0; margin: 0; }
+  ul.plain li { margin-bottom: 6px; }
+  .contact p { margin: 4px 0; }
+  footer {
+    margin-top: 56px;
+    padding-top: 12px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Chongxian Zhu</h1>
+  <p class="role">Visiting Researcher, Department of Economics, University of Birmingham</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#research">Research</a>
+  <a href="#teaching">Teaching</a>
+  <a href="#contact">Contact</a>
+  <a href="Zhu_CV.pdf">CV</a>
+</nav>
+
+<section id="about">
+  <h2>About</h2>
+  <p>I am an econometrician at the Department of Economics, University of Birmingham. My research develops estimation and inference methods for panel data models whose relationships change across regimes and differ across units, while units are linked through unobserved common factors.</p>
+  <p>My work covers threshold and kink regression, structural breaks and interactive fixed effects. I received my PhD in Economics from the University of Birmingham in 2026, supervised by Yiannis Karavias and Marco Barassi.</p>
+  <p><strong>I am on the 2026–2027 academic job market.</strong></p>
+</section>
+
+<section id="research">
+  <h2>Research</h2>
+
+  <h3>Job Market Paper</h3>
+  <div class="paper">
+    <span class="jmp-tag">Job Market Paper</span><br>
+    <span class="title">Single-Index Kink Regression in Panel Data with Interactive Fixed Effects</span>
+    <p class="meta">with Marco Barassi, Jan Ditzen and Yiannis Karavias. This version: December 2026.</p>
+    <!-- PDF link: add back after the proof check and co-authors' agreement
+    <div class="links">
+      <a href="papers/Zhu_JMP_SingleIndexKink.pdf">PDF</a>
+    </div>
+    -->
+    <details open>
+      <summary>Abstract</summary>
+      <p class="abstract">This paper studies panel kink regression with a single-index threshold variable, heterogeneous slopes and interactive fixed effects. The model is estimated by the common correlated effects approach, and the asymptotic theory is developed for a fixed number of time periods. We establish identification of the index parameters from primitive conditions, and we propose a semismooth Newton–Raphson algorithm combined with a re-parametrization that handles the normalization of the index. The estimators are √N-consistent. Their limiting distribution is normal when the number of cross-sectional averages equals the number of factors, but in general it is a normal distribution with a random mean. We show that, because the kink regressor is a nonlinear function of the factors, the estimation of the factors by cross-sectional averages has a first-order effect on the limiting distribution. We develop inference procedures that account for this effect, based on a consistent estimator of the number of factors, and a test for the presence of a kink. We also allow for observed common factors and for spatial dependence between neighbouring units, and we study the finite-sample properties of the procedures in Monte Carlo experiments. In an application to 527 US counties, the critical July temperature above which corn yields fall sharply is estimated to rise with July precipitation. The heat damage above the critical temperature is robust to spatial dependence across counties, whereas the strength of the evidence for the rise depends on how far this dependence extends.</p>
+    </details>
+  </div>
+
+  <h3>Papers Under Review</h3>
+  <div class="paper">
+    <span class="title">Threshold Regression in Heterogeneous Panel Data with Interactive Fixed Effects</span>
+    <p class="meta">with Marco Barassi and Yiannis Karavias. Revision submitted, third round, <em>Journal of Business &amp; Economic Statistics</em>.</p>
+    <div class="links">
+      <a href="https://arxiv.org/abs/ARXIV_ID_HERE">arXiv</a>
+    </div>
+  </div>
+
+  <h3>Work in Progress</h3>
+  <div class="paper">
+    <span class="title">Interval Estimators for Structural Break Dates in Heterogeneous Panels</span>
+    <p class="meta">with Marco Barassi and Yiannis Karavias</p>
+  </div>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <ul class="plain">
+    <li><strong>Econometric Theory</strong>, third-year undergraduate, University of Birmingham. Teaching Assistant, Spring Semester 2022–2024.</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Department of Economics, Birmingham Business School<br>
+  University House, Edgbaston, University of Birmingham, Birmingham B15 2TY, UK</p>
+  <p>Email: <a href="mailto:c.zhu@bham.ac.uk">c.zhu@bham.ac.uk</a></p>
+  <p>ORCID: <a href="https://orcid.org/0009-0003-2037-7163">0009-0003-2037-7163</a></p>
+  <p><a href="Zhu_CV.pdf">Curriculum Vitae (PDF)</a></p>
+</section>
+
+<footer>
+  Last updated: December 2026
+</footer>
+
+</main>
+</body>
+</html>
